@@ -1,14 +1,14 @@
+
 # CSL Asset Previewer
 
-**A 3D asset inspection tool for Cities: Skylines vehicles.**
+**A standalone 3D asset inspection and validation tool for Cities: Skylines modders.**
 
-<!-- PROJECT HERO IMAGE -->
 <p align="center">
   <img src="images/project-preview.png" alt="CSL Asset Previewer - Project Preview" width="100%">
 </p>
 
 <p align="center">
-  A standalone application for visualizing, inspecting and analyzing 3D vehicle assets from Cities: Skylines.
+  A dedicated environment for creators to preview, inspect and validate their own Cities: Skylines vehicle assets without launching the game.
 </p>
 
 <p align="center">
@@ -22,15 +22,16 @@
 
 ## Overview
 
-**CSL Asset Previewer** is a standalone 3D visualization tool designed to inspect vehicle assets created for *Cities: Skylines*.
+**CSL Asset Previewer** is a standalone 3D visualization and inspection tool designed for creators and modders developing custom vehicle assets for *Cities: Skylines*.
 
-The application provides a dedicated environment for previewing 3D models, examining their texture maps, switching between LOD models and evaluating materials under different lighting conditions.
+The application allows users to inspect their own 3D models and textures during the development process, providing a convenient way to verify their work without having to launch the game's Asset Editor. It offers a dedicated environment for previewing 3D models, examining texture maps, switching between LOD models, and evaluating materials under different lighting conditions.
 
-It is designed to simplify the asset inspection workflow without requiring users to open a full 3D modeling application.
+By reproducing key visual aspects of the game's asset workflow, CSL Asset Previewer helps creators identify potential issues and validate their assets before importing them into the game.
 
 ## Features
 
 ### 3D Model Viewer
+
 - Preview FBX, GLB and GLTF models.
 - Orbit camera and adjustable zoom.
 - First-person inspection mode.
@@ -38,6 +39,7 @@ It is designed to simplify the asset inspection workflow without requiring users
 - Triangle counter with a 7,000-triangle reference threshold.
 
 ### Texture Inspection
+
 Supports the following texture maps:
 
 | Suffix | Map | Description |
@@ -50,23 +52,28 @@ Supports the following texture maps:
 | `_n` | Normal | Surface detail and relief |
 
 ### Material Visualization
+
 - Custom vehicle material shader.
 - Night mode with enhanced emissive intensity.
 - Color variation controls.
-- Specular-based partial transparency.
+- Specular-based visual inspection.
 - Normal map visualization on the model.
 
 ### Lighting and Environment
+
 - Day and night HDR environments.
 - Automatic environment switching.
 - Directional lighting adjustments.
+- Environment-based reflections for material inspection.
 
 ### LOD Management
+
 - Automatic LOD0 and LOD1 detection.
 - Quick switching between model levels.
 - Model refresh while preserving camera and selection state.
 
 ### Interface
+
 - Adjustable interface scaling.
 - Persistent user preferences.
 - Organized model and texture panels.
@@ -75,7 +82,7 @@ Supports the following texture maps:
 
 Get the latest version from the GitHub Releases section.
 
-**[Download the latest release](../../releases/latest)**
+[**Download the latest release**](../../releases/latest)
 
 The release package contains the application files required to run CSL Asset Previewer.
 
@@ -99,26 +106,45 @@ No source project or development environment is required.
 
 ## Screenshots
 
-<!-- Add application screenshots below -->
+### Main Interface + 3D Model Preview + Texture Inspection
 
-### Main Interface
-![Main Interface](images/screenshot-main.png)
+![Main Interface](images/Daylight.png)
 
-### 3D Model Preview
-![3D Model Preview](images/screenshot-3d.png)
+### Night Environment + Change Lighting Map On/Off
 
-### Texture Inspection
-![Texture Inspection](images/screenshot-textures.png)
+![Night Environment with Lighting On](images/Nightlight-lightingOn.png)
 
-### Night Environment
-![Night Environment](images/screenshot-night.png)
+![Night Environment with Lighting Off](images/Nightlight-lightingOff.png)
+
+## Credits and References
+
+### Technical Reference
+
+This project uses [CSL Modding](https://cslmodding.info/) as a technical reference for understanding *Cities: Skylines* asset creation conventions, texture maps, material properties and LOD requirements.
+
+- **CSL Modding:** https://cslmodding.info/
+- **Repository:** https://github.com/comradeintense/cslmodding
+
+CSL Modding is an independent community resource. It is credited as a technical reference and is not part of the CSL Asset Previewer development team.
+
+### HDR Environment Maps
+
+The following environment maps from [Poly Haven](https://polyhaven.com/) are used for environmental lighting and material visualization:
+
+| Environment | HDRI |
+|---|---|
+| Day | [Kloofendal 48d Partly Cloudy Puresky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) |
+| Night | [Qwantani Moon Noon Puresky](https://polyhaven.com/a/qwantani_moon_noon_puresky) |
+
+**Source:** Poly Haven — HDRI environment maps.
 
 ## Project Information
 
 **Project:** CSL Asset Previewer  
-**Category:** 3D Asset Visualization Tool  
+**Category:** 3D Asset Visualization and Validation Tool  
 **Engine:** Godot Engine  
-**Purpose:** Cities: Skylines vehicle asset preview
+**Target audience:** Cities: Skylines asset creators and modders  
+**Purpose:** Independent inspection and validation of custom vehicle assets outside the game.
 
 ## Disclaimer
 
@@ -129,5 +155,5 @@ CSL Asset Previewer is an independent community tool and is not affiliated with,
 ---
 
 <p align="center">
-  <sub>CSL Asset Previewer · Independent tool for vehicle asset visualization</sub>
+  <sub>CSL Asset Previewer · Independent tool for Cities: Skylines asset creators</sub>
 </p>
